@@ -1,0 +1,149 @@
+{
+  "id": "tokyo-02",
+  "storyId": "tokyo",
+  "episode": 2,
+  "title": "コンビニ",
+  "titleEn": "The konbini",
+  "scene": {"backdrop": "shop", "place": "🏪", "cast": ["🧑‍🎓", "👨‍🏫"]},
+  "sentences": [
+    {
+      "ja": "ケンはおなかがすきました。",
+      "en": "Ken is hungry.",
+      "visual": "🍽️",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "おなか", "reading": "おなか", "base": "おなか", "pos": "noun", "gloss": "stomach / belly"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "すきました", "reading": "すきました", "base": "すく", "pos": "verb", "gloss": "got empty (= is hungry)", "baseReading": "すく"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "部屋に食べ物がありません。",
+      "en": "There's no food in the room.",
+      "visual": "🚫",
+      "tokens": [
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "食べ物", "reading": "たべもの", "base": "食べ物", "pos": "noun", "gloss": "food"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "ありません", "reading": "ありません", "base": "ある", "pos": "verb", "gloss": "there isn't", "baseReading": "ある"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはコンビニに行きます。",
+      "en": "Ken goes to the konbini.",
+      "visual": "🚶",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "コンビニ", "reading": "こんびに", "base": "コンビニ", "pos": "noun", "gloss": "convenience store"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "行きます", "reading": "いきます", "base": "行く", "pos": "verb", "gloss": "goes", "baseReading": "いく"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "コンビニは小さいです。",
+      "en": "The konbini is small.",
+      "visual": "🏪",
+      "tokens": [
+        {"surface": "コンビニ", "reading": "こんびに", "base": "コンビニ", "pos": "noun", "gloss": "convenience store"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、食べ物が多いです。",
+      "en": "But there's lots of food.",
+      "visual": "🍙🥪🍜",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "食べ物", "reading": "たべもの", "base": "食べ物", "pos": "noun", "gloss": "food"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはおにぎりを買います。",
+      "en": "Ken buys a rice ball.",
+      "visual": "🍙",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "おにぎり", "reading": "おにぎり", "base": "おにぎり", "pos": "noun", "gloss": "rice ball"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "buys", "baseReading": "かう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "水も買います。",
+      "en": "He buys water too.",
+      "visual": "💧",
+      "tokens": [
+        {"surface": "水", "reading": "みず", "base": "水", "pos": "noun", "gloss": "water"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "buys", "baseReading": "かう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「いらっしゃいませ。」",
+      "en": "\"Welcome!\"",
+      "visual": "🙇",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "いらっしゃいませ", "reading": "いらっしゃいませ", "base": "いらっしゃいませ", "pos": "expression", "gloss": "welcome! (shop greeting)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「三百円です。」",
+      "en": "\"That's 300 yen.\"",
+      "visual": "💴",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "三百", "reading": "さんびゃく", "base": "三百", "pos": "number", "gloss": "three hundred"},
+        {"surface": "円", "reading": "えん", "base": "円", "pos": "counter", "gloss": "yen"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンはさいふをさがします。",
+      "en": "Ken looks for his wallet.",
+      "visual": "🔍",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "さがします", "reading": "さがします", "base": "さがす", "pos": "verb", "gloss": "looks for", "baseReading": "さがす"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？さいふがありません！",
+      "en": "Huh? His wallet isn't there!",
+      "visual": "😱",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "ありません", "reading": "ありません", "base": "ある", "pos": "verb", "gloss": "there isn't", "baseReading": "ある"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    }
+  ]
+}

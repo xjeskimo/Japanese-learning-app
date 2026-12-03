@@ -1,0 +1,188 @@
+{
+  "id": "cafe-01",
+  "storyId": "cafe",
+  "episode": 1,
+  "title": "カフェ",
+  "titleEn": "The café",
+  "scene": {"backdrop": "cafe", "place": "☕", "cast": ["👩", "🧑‍🎓"]},
+  "sentences": [
+    {
+      "ja": "ゆいはカフェで働きます。",
+      "en": "Yui works at a café.",
+      "visual": "☕",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "カフェ", "reading": "かふぇ", "base": "カフェ", "pos": "noun", "gloss": "café"},
+        {"surface": "で", "reading": "で", "base": "で", "pos": "particle", "gloss": "at / by (means)"},
+        {"surface": "働きます", "reading": "はたらきます", "base": "働く", "pos": "verb", "gloss": "works", "baseReading": "はたらく"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "カフェは駅の近くです。",
+      "en": "The café is near the station.",
+      "visual": "🚉",
+      "tokens": [
+        {"surface": "カフェ", "reading": "かふぇ", "base": "カフェ", "pos": "noun", "gloss": "café"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "駅", "reading": "えき", "base": "駅", "pos": "noun", "gloss": "station"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "近く", "reading": "ちかく", "base": "近く", "pos": "noun", "gloss": "near / nearby"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "小さいカフェです。",
+      "en": "It's a small café.",
+      "visual": "☕",
+      "tokens": [
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "カフェ", "reading": "かふぇ", "base": "カフェ", "pos": "noun", "gloss": "café"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、きれいです。",
+      "en": "But it's pretty.",
+      "visual": "✨",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "きれい", "reading": "きれい", "base": "きれい", "pos": "na-adjective", "gloss": "clean / pretty"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "土曜日、ケンがカフェに来ます。",
+      "en": "On Saturday, Ken comes to the café.",
+      "visual": "🧑‍🎓",
+      "tokens": [
+        {"surface": "土曜日", "reading": "どようび", "base": "土曜日", "pos": "noun", "gloss": "Saturday"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "カフェ", "reading": "かふぇ", "base": "カフェ", "pos": "noun", "gloss": "café"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "来ます", "reading": "きます", "base": "来る", "pos": "verb", "gloss": "comes", "baseReading": "くる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「いらっしゃいませ！あ、ケンさん！」",
+      "en": "\"Welcome! Oh, Ken!\"",
+      "visual": "😊",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "いらっしゃいませ", "reading": "いらっしゃいませ", "base": "いらっしゃいませ", "pos": "expression", "gloss": "welcome! (shop greeting)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "あ", "reading": "あ", "base": "あ", "pos": "interjection", "gloss": "oh!"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「こんにちは、ゆいさん。」",
+      "en": "\"Hello, Yui.\"",
+      "visual": "👋",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "こんにちは", "reading": "こんにちは", "base": "こんにちは", "pos": "expression", "gloss": "hello"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「コーヒーをください。」",
+      "en": "\"A coffee, please.\"",
+      "visual": "☕",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "コーヒー", "reading": "こーひー", "base": "コーヒー", "pos": "noun", "gloss": "coffee"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "ください", "reading": "ください", "base": "ください", "pos": "expression", "gloss": "please (give me)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「ケーキもありますよ。」",
+      "en": "\"We have cake too.\"",
+      "visual": "🍰",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ケーキ", "reading": "けーき", "base": "ケーキ", "pos": "noun", "gloss": "cake"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "あります", "reading": "あります", "base": "ある", "pos": "verb", "gloss": "there is", "baseReading": "ある"},
+        {"surface": "よ", "reading": "よ", "base": "よ", "pos": "particle", "gloss": "(you know!)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「じゃあ、ケーキもください。」",
+      "en": "\"Then cake too, please.\"",
+      "visual": "🍰",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "じゃあ", "reading": "じゃあ", "base": "じゃあ", "pos": "conjunction", "gloss": "well then"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ケーキ", "reading": "けーき", "base": "ケーキ", "pos": "noun", "gloss": "cake"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "ください", "reading": "ください", "base": "ください", "pos": "expression", "gloss": "please (give me)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "コーヒーとケーキは五百円です。",
+      "en": "Coffee and cake are 500 yen.",
+      "visual": "💴",
+      "tokens": [
+        {"surface": "コーヒー", "reading": "こーひー", "base": "コーヒー", "pos": "noun", "gloss": "coffee"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "ケーキ", "reading": "けーき", "base": "ケーキ", "pos": "noun", "gloss": "cake"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "五百", "reading": "ごひゃく", "base": "五百", "pos": "number", "gloss": "five hundred"},
+        {"surface": "円", "reading": "えん", "base": "円", "pos": "counter", "gloss": "yen"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはさいふを見ます。",
+      "en": "Ken looks at his wallet.",
+      "visual": "👛",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "見ます", "reading": "みます", "base": "見る", "pos": "verb", "gloss": "looks at", "baseReading": "みる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "今日はさいふがあります！",
+      "en": "Today he has his wallet!",
+      "visual": "😄",
+      "tokens": [
+        {"surface": "今日", "reading": "きょう", "base": "今日", "pos": "noun", "gloss": "today"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "あります", "reading": "あります", "base": "ある", "pos": "verb", "gloss": "there is", "baseReading": "ある"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    }
+  ]
+}

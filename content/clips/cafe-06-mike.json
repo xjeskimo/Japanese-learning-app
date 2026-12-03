@@ -1,0 +1,174 @@
+{
+  "id": "cafe-06",
+  "storyId": "cafe",
+  "episode": 6,
+  "title": "ミケ",
+  "titleEn": "Mike",
+  "scene": {"backdrop": "home", "place": "📦", "cast": ["🧑‍🎓", "👩", "🐈"]},
+  "sentences": [
+    {
+      "ja": "箱の中にミケがいます！",
+      "en": "Mike is in the box!",
+      "visual": "📦🐈",
+      "tokens": [
+        {"surface": "箱", "reading": "はこ", "base": "箱", "pos": "noun", "gloss": "box"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "中", "reading": "なか", "base": "中", "pos": "noun", "gloss": "inside"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "います", "reading": "います", "base": "いる", "pos": "verb", "gloss": "is", "baseReading": "いる"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "「ミケ！」",
+      "en": "\"Mike!\"",
+      "visual": "😮",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ミケは元気です。",
+      "en": "Mike is fine.",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "元気", "reading": "げんき", "base": "元気", "pos": "na-adjective", "gloss": "well / healthy / lively"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？小さいねこもいます。",
+      "en": "Huh? There are little cats too.",
+      "visual": "🐱",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "います", "reading": "います", "base": "いる", "pos": "verb", "gloss": "there are", "baseReading": "いる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "一、二、三…小さいねこが三匹です！",
+      "en": "One, two, three... three kittens!",
+      "visual": "🐱🐱🐱",
+      "tokens": [
+        {"surface": "一", "reading": "いち", "base": "一", "pos": "number", "gloss": "one"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "二", "reading": "に", "base": "二", "pos": "number", "gloss": "two"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "三", "reading": "さん", "base": "三", "pos": "number", "gloss": "three"},
+        {"surface": "…", "reading": "…", "base": "…", "pos": "punctuation", "gloss": "…"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "三", "reading": "さん", "base": "三", "pos": "number", "gloss": "three"},
+        {"surface": "匹", "reading": "びき", "base": "匹", "pos": "counter", "gloss": "counter for small animals", "baseReading": "ひき"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "ケンはゆいに電話します。",
+      "en": "Ken calls Yui.",
+      "visual": "📱",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "電話", "reading": "でんわ", "base": "電話", "pos": "noun", "gloss": "phone / phone call"},
+        {"surface": "します", "reading": "します", "base": "する", "pos": "verb", "gloss": "does (= calls)", "baseReading": "する"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ゆいが来ます。",
+      "en": "Yui comes over.",
+      "visual": "👩",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "来ます", "reading": "きます", "base": "来る", "pos": "verb", "gloss": "comes", "baseReading": "くる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ミケ！よかった！」",
+      "en": "\"Mike! Thank goodness!\"",
+      "visual": "🥹",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "よかった", "reading": "よかった", "base": "よかった", "pos": "expression", "gloss": "thank goodness!"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「ミケの子どもですね。」",
+      "en": "\"They're Mike's babies, aren't they?\"",
+      "visual": "🐈🐱",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "子ども", "reading": "こども", "base": "子ども", "pos": "noun", "gloss": "child / children"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「かわいい！」",
+      "en": "\"So cute!\"",
+      "visual": "🥰",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "かわいい", "reading": "かわいい", "base": "かわいい", "pos": "i-adjective", "gloss": "cute"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンの部屋は小さいです。",
+      "en": "Ken's room is small.",
+      "visual": "📦",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、今日はにぎやかです。",
+      "en": "But today it's lively.",
+      "visual": "🎉",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "今日", "reading": "きょう", "base": "今日", "pos": "noun", "gloss": "today"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "にぎやか", "reading": "にぎやか", "base": "にぎやか", "pos": "na-adjective", "gloss": "lively / busy"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    }
+  ]
+}

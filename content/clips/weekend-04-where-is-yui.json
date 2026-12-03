@@ -1,0 +1,186 @@
+{
+  "id": "weekend-04",
+  "storyId": "weekend",
+  "episode": 4,
+  "title": "ゆいはどこ？",
+  "titleEn": "Where is Yui?",
+  "scene": {"backdrop": "street", "place": "⛩️", "cast": ["🧑‍🎓"]},
+  "sentences": [
+    {
+      "ja": "お寺はとてもきれいです。",
+      "en": "The temple is very beautiful.",
+      "visual": "⛩️",
+      "tokens": [
+        {"surface": "お寺", "reading": "おてら", "base": "お寺", "pos": "noun", "gloss": "temple"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "とても", "reading": "とても", "base": "とても", "pos": "adverb", "gloss": "very"},
+        {"surface": "きれい", "reading": "きれい", "base": "きれい", "pos": "na-adjective", "gloss": "clean / pretty"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは写真をたくさんとります。",
+      "en": "Ken takes lots of photos.",
+      "visual": "📸",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "写真", "reading": "しゃしん", "base": "写真", "pos": "noun", "gloss": "photo"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "たくさん", "reading": "たくさん", "base": "たくさん", "pos": "adverb", "gloss": "a lot / many"},
+        {"surface": "とります", "reading": "とります", "base": "とる", "pos": "verb", "gloss": "takes", "baseReading": "とる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？ゆいさんは？",
+      "en": "Huh? Where's Yui?",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"}
+      ]
+    },
+    {
+      "ja": "ゆいがいません！",
+      "en": "Yui isn't there!",
+      "visual": "😱",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "いません", "reading": "いません", "base": "いる", "pos": "verb", "gloss": "isn't here", "baseReading": "いる"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "人が多いです。ゆいが見えません。",
+      "en": "There are so many people. He can't see Yui.",
+      "visual": "👥👥👥",
+      "tokens": [
+        {"surface": "人", "reading": "ひと", "base": "人", "pos": "noun", "gloss": "person / people"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "見えません", "reading": "みえません", "base": "見える", "pos": "verb", "gloss": "can't see", "baseReading": "みえる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは電話します。",
+      "en": "Ken calls her.",
+      "visual": "📱",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "電話", "reading": "でんわ", "base": "電話", "pos": "noun", "gloss": "phone / phone call"},
+        {"surface": "します", "reading": "します", "base": "する", "pos": "verb", "gloss": "does (= calls)", "baseReading": "する"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、ゆいは出ません。",
+      "en": "But Yui doesn't answer.",
+      "visual": "📵",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "出ません", "reading": "でません", "base": "出る", "pos": "verb", "gloss": "doesn't answer", "baseReading": "でる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはお寺の前で待ちます。",
+      "en": "Ken waits in front of the temple.",
+      "visual": "⏳",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "お寺", "reading": "おてら", "base": "お寺", "pos": "noun", "gloss": "temple"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "前", "reading": "まえ", "base": "前", "pos": "noun", "gloss": "in front (of)"},
+        {"surface": "で", "reading": "で", "base": "で", "pos": "particle", "gloss": "at / by (means)"},
+        {"surface": "待ちます", "reading": "まちます", "base": "待つ", "pos": "verb", "gloss": "waits", "baseReading": "まつ"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "五分…十分…",
+      "en": "Five minutes... ten minutes...",
+      "visual": "🕐",
+      "tokens": [
+        {"surface": "五", "reading": "ご", "base": "五", "pos": "number", "gloss": "five"},
+        {"surface": "分", "reading": "ふん", "base": "分", "pos": "counter", "gloss": "minute(s)"},
+        {"surface": "…", "reading": "…", "base": "…", "pos": "punctuation", "gloss": "…"},
+        {"surface": "十", "reading": "じゅっ", "base": "十", "pos": "number", "gloss": "ten", "baseReading": "じゅう"},
+        {"surface": "分", "reading": "ぷん", "base": "分", "pos": "counter", "gloss": "minute(s)", "baseReading": "ふん"},
+        {"surface": "…", "reading": "…", "base": "…", "pos": "punctuation", "gloss": "…"}
+      ]
+    },
+    {
+      "ja": "「ケンさん！」",
+      "en": "\"Ken!\"",
+      "visual": "📢",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ゆいです！手にアイスクリームがあります。",
+      "en": "It's Yui! She has ice cream in her hands.",
+      "visual": "🍦🍦",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "手", "reading": "て", "base": "手", "pos": "noun", "gloss": "hand"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "アイスクリーム", "reading": "あいすくりーむ", "base": "アイスクリーム", "pos": "noun", "gloss": "ice cream"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "あります", "reading": "あります", "base": "ある", "pos": "verb", "gloss": "there is", "baseReading": "ある"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「アイスクリーム、どうぞ。」",
+      "en": "\"Here, have an ice cream.\"",
+      "visual": "🍦",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "アイスクリーム", "reading": "あいすくりーむ", "base": "アイスクリーム", "pos": "noun", "gloss": "ice cream"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "どうぞ", "reading": "どうぞ", "base": "どうぞ", "pos": "expression", "gloss": "here you go / please"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンは笑います。「ありがとう。」",
+      "en": "Ken smiles. \"Thanks.\"",
+      "visual": "😄",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "笑います", "reading": "わらいます", "base": "笑う", "pos": "verb", "gloss": "smiles", "baseReading": "わらう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ありがとう", "reading": "ありがとう", "base": "ありがとう", "pos": "expression", "gloss": "thanks"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    }
+  ]
+}

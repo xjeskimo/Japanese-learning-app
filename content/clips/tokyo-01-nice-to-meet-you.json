@@ -1,0 +1,151 @@
+{
+  "id": "tokyo-01",
+  "storyId": "tokyo",
+  "episode": 1,
+  "title": "はじめまして",
+  "titleEn": "Nice to meet you",
+  "scene": {"backdrop": "sky", "place": "🗼", "cast": ["🧑‍🎓"]},
+  "sentences": [
+    {
+      "ja": "はじめまして。",
+      "en": "Nice to meet you.",
+      "visual": "👋",
+      "tokens": [
+        {"surface": "はじめまして", "reading": "はじめまして", "base": "はじめまして", "pos": "expression", "gloss": "nice to meet you"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンです。",
+      "en": "I'm Ken.",
+      "visual": "🧑‍🎓",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは学生です。",
+      "en": "Ken is a student.",
+      "visual": "🎒",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "学生", "reading": "がくせい", "base": "学生", "pos": "noun", "gloss": "student"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ここは東京です。",
+      "en": "This is Tokyo.",
+      "visual": "🗼",
+      "tokens": [
+        {"surface": "ここ", "reading": "ここ", "base": "ここ", "pos": "pronoun", "gloss": "here / this place"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "東京", "reading": "とうきょう", "base": "東京", "pos": "proper-noun", "gloss": "Tokyo"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "東京は大きいです。",
+      "en": "Tokyo is big.",
+      "visual": "🏙️",
+      "tokens": [
+        {"surface": "東京", "reading": "とうきょう", "base": "東京", "pos": "proper-noun", "gloss": "Tokyo"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "大きい", "reading": "おおきい", "base": "大きい", "pos": "i-adjective", "gloss": "big"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "人が多いです。",
+      "en": "There are a lot of people.",
+      "visual": "👥👥👥",
+      "tokens": [
+        {"surface": "人", "reading": "ひと", "base": "人", "pos": "noun", "gloss": "person / people"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "これはケンの部屋です。",
+      "en": "This is Ken's room.",
+      "visual": "🚪",
+      "tokens": [
+        {"surface": "これ", "reading": "これ", "base": "これ", "pos": "pronoun", "gloss": "this (thing)"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "部屋は小さいです。",
+      "en": "The room is small.",
+      "visual": "📦",
+      "tokens": [
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、きれいです。",
+      "en": "But it's clean.",
+      "visual": "✨",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "きれい", "reading": "きれい", "base": "きれい", "pos": "na-adjective", "gloss": "clean / pretty"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？ねこです。",
+      "en": "Huh? It's a cat.",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "小さいねこです。",
+      "en": "It's a small cat.",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "だれのねこですか。",
+      "en": "Whose cat is it?",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "だれ", "reading": "だれ", "base": "だれ", "pos": "pronoun", "gloss": "who"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    }
+  ]
+}

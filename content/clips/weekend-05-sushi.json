@@ -1,0 +1,168 @@
+{
+  "id": "weekend-05",
+  "storyId": "weekend",
+  "episode": 5,
+  "title": "すし",
+  "titleEn": "Sushi",
+  "scene": {"backdrop": "shop", "place": "🍣", "cast": ["🧑‍🎓", "👩"]},
+  "sentences": [
+    {
+      "ja": "夕方です。",
+      "en": "It's evening.",
+      "visual": "🌇",
+      "tokens": [
+        {"surface": "夕方", "reading": "ゆうがた", "base": "夕方", "pos": "noun", "gloss": "evening"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「おなかがすきましたね。」",
+      "en": "\"We're hungry, aren't we?\"",
+      "visual": "🍽️",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "おなか", "reading": "おなか", "base": "おなか", "pos": "noun", "gloss": "stomach / belly"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "すきました", "reading": "すきました", "base": "すく", "pos": "verb", "gloss": "got empty (= hungry)", "baseReading": "すく"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「すしはどうですか。」",
+      "en": "\"How about sushi?\"",
+      "visual": "🍣",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "すし", "reading": "すし", "base": "すし", "pos": "noun", "gloss": "sushi"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "どう", "reading": "どう", "base": "どう", "pos": "adverb", "gloss": "how"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「すし！はじめてです！」",
+      "en": "\"Sushi! It's my first time!\"",
+      "visual": "🤩",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "すし", "reading": "すし", "base": "すし", "pos": "noun", "gloss": "sushi"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "はじめて", "reading": "はじめて", "base": "はじめて", "pos": "adverb", "gloss": "for the first time"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "店の中は小さいです。",
+      "en": "The inside of the shop is small.",
+      "visual": "🏠",
+      "tokens": [
+        {"surface": "店", "reading": "みせ", "base": "店", "pos": "noun", "gloss": "shop / store"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "中", "reading": "なか", "base": "中", "pos": "noun", "gloss": "inside"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "すしが回ります。",
+      "en": "The sushi goes around (on a belt).",
+      "visual": "🔄",
+      "tokens": [
+        {"surface": "すし", "reading": "すし", "base": "すし", "pos": "noun", "gloss": "sushi"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "回ります", "reading": "まわります", "base": "回る", "pos": "verb", "gloss": "goes around", "baseReading": "まわる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはまぐろを取ります。",
+      "en": "Ken takes tuna.",
+      "visual": "🍣",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "まぐろ", "reading": "まぐろ", "base": "まぐろ", "pos": "noun", "gloss": "tuna"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "取ります", "reading": "とります", "base": "取る", "pos": "verb", "gloss": "takes", "baseReading": "とる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「おいしい！」",
+      "en": "\"Delicious!\"",
+      "visual": "😋",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "おいしい", "reading": "おいしい", "base": "おいしい", "pos": "i-adjective", "gloss": "tasty / delicious"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ゆいはたまごを取ります。",
+      "en": "Yui takes egg.",
+      "visual": "🍳",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "たまご", "reading": "たまご", "base": "たまご", "pos": "noun", "gloss": "egg"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "取ります", "reading": "とります", "base": "取る", "pos": "verb", "gloss": "takes", "baseReading": "とる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは十皿食べます。",
+      "en": "Ken eats ten plates.",
+      "visual": "🍽️🍽️🍽️",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "十", "reading": "じゅっ", "base": "十", "pos": "number", "gloss": "ten", "baseReading": "じゅう"},
+        {"surface": "皿", "reading": "さら", "base": "皿", "pos": "counter", "gloss": "plate(s)"},
+        {"surface": "食べます", "reading": "たべます", "base": "食べる", "pos": "verb", "gloss": "eats", "baseReading": "たべる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ケンさん、たくさん食べますね！」",
+      "en": "\"Ken, you eat a lot!\"",
+      "visual": "😆",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "たくさん", "reading": "たくさん", "base": "たくさん", "pos": "adverb", "gloss": "a lot / many"},
+        {"surface": "食べます", "reading": "たべます", "base": "食べる", "pos": "verb", "gloss": "eat", "baseReading": "たべる"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「すしが大好きです！」",
+      "en": "\"I love sushi!\"",
+      "visual": "❤️",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "すし", "reading": "すし", "base": "すし", "pos": "noun", "gloss": "sushi"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "大好き", "reading": "だいすき", "base": "大好き", "pos": "na-adjective", "gloss": "love / really like"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    }
+  ]
+}

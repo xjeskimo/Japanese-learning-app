@@ -1,0 +1,33 @@
+{
+  "id": "tokyo",
+  "order": 1,
+  "title": "ケンの東京",
+  "titleEn": "Ken's Tokyo",
+  "description": "Ken has just moved to Tokyo to study. A tiny room, a busy city, a mysterious cat — and a wallet that goes missing on day one.",
+  "characters": [
+    {
+      "name": "ケン",
+      "reading": "けん",
+      "emoji": "🧑‍🎓",
+      "description": "A student who just arrived in Tokyo."
+    },
+    {
+      "name": "ゆい",
+      "reading": "ゆい",
+      "emoji": "👩",
+      "description": "Ken's neighbor, also a university student."
+    },
+    {
+      "name": "田中",
+      "reading": "たなか",
+      "emoji": "👨‍🏫",
+      "description": "Works at the konbini... or does he?"
+    },
+    {
+      "name": "ミケ",
+      "reading": "みけ",
+      "emoji": "🐈",
+      "description": "A small calico cat."
+    }
+  ]
+}

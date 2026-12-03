@@ -1,0 +1,158 @@
+{
+  "id": "cafe-05",
+  "storyId": "cafe",
+  "episode": 5,
+  "title": "夜の音",
+  "titleEn": "A sound in the night",
+  "scene": {"backdrop": "night", "place": "🌙", "cast": ["🧑‍🎓"]},
+  "sentences": [
+    {
+      "ja": "夜です。",
+      "en": "It's night.",
+      "visual": "🌙",
+      "tokens": [
+        {"surface": "夜", "reading": "よる", "base": "夜", "pos": "noun", "gloss": "night"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは部屋で本を読みます。",
+      "en": "Ken reads a book in his room.",
+      "visual": "📖",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "で", "reading": "で", "base": "で", "pos": "particle", "gloss": "at / by (means)"},
+        {"surface": "本", "reading": "ほん", "base": "本", "pos": "noun", "gloss": "book"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "読みます", "reading": "よみます", "base": "読む", "pos": "verb", "gloss": "reads", "baseReading": "よむ"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "外は静かです。",
+      "en": "It's quiet outside.",
+      "visual": "🤫",
+      "tokens": [
+        {"surface": "外", "reading": "そと", "base": "外", "pos": "noun", "gloss": "outside"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "静か", "reading": "しずか", "base": "静か", "pos": "na-adjective", "gloss": "quiet"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ミケはまだいません。",
+      "en": "Mike still isn't back.",
+      "visual": "🚫",
+      "tokens": [
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "まだ", "reading": "まだ", "base": "まだ", "pos": "adverb", "gloss": "still / (not) yet"},
+        {"surface": "いません", "reading": "いません", "base": "いる", "pos": "verb", "gloss": "isn't here", "baseReading": "いる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはねむいです。",
+      "en": "Ken is sleepy.",
+      "visual": "😪",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ねむい", "reading": "ねむい", "base": "ねむい", "pos": "i-adjective", "gloss": "sleepy"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "でも、寝ません。",
+      "en": "But he doesn't go to bed.",
+      "visual": "👀",
+      "tokens": [
+        {"surface": "でも", "reading": "でも", "base": "でも", "pos": "conjunction", "gloss": "but"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "寝ません", "reading": "ねません", "base": "寝る", "pos": "verb", "gloss": "doesn't sleep", "baseReading": "ねる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "その時、音がします。",
+      "en": "Just then, there is a sound.",
+      "visual": "👂",
+      "tokens": [
+        {"surface": "その", "reading": "その", "base": "その", "pos": "prefix", "gloss": "that ..."},
+        {"surface": "時", "reading": "とき", "base": "時", "pos": "noun", "gloss": "time / moment", "id": "時~toki"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "音", "reading": "おと", "base": "音", "pos": "noun", "gloss": "sound"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "します", "reading": "します", "base": "する", "pos": "verb", "gloss": "(a sound) is heard", "baseReading": "する"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「にゃあ」",
+      "en": "\"Meow.\"",
+      "visual": "🐱",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "にゃあ", "reading": "にゃあ", "base": "にゃあ", "pos": "interjection", "gloss": "meow"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「え？」",
+      "en": "\"Huh?\"",
+      "visual": "😮",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "え", "reading": "え", "base": "え", "pos": "interjection", "gloss": "eh? / what?"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "音はケンの部屋の中です。",
+      "en": "The sound is inside Ken's room.",
+      "visual": "🏠",
+      "tokens": [
+        {"surface": "音", "reading": "おと", "base": "音", "pos": "noun", "gloss": "sound"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "中", "reading": "なか", "base": "中", "pos": "noun", "gloss": "inside"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「にゃあ、にゃあ」",
+      "en": "\"Meow, meow.\"",
+      "visual": "🐱🐱",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "にゃあ", "reading": "にゃあ", "base": "にゃあ", "pos": "interjection", "gloss": "meow"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "にゃあ", "reading": "にゃあ", "base": "にゃあ", "pos": "interjection", "gloss": "meow"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンは箱を見ます。",
+      "en": "Ken looks at a box.",
+      "visual": "📦",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "箱", "reading": "はこ", "base": "箱", "pos": "noun", "gloss": "box"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "見ます", "reading": "みます", "base": "見る", "pos": "verb", "gloss": "looks at", "baseReading": "みる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    }
+  ]
+}

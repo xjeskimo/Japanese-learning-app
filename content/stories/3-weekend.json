@@ -1,0 +1,21 @@
+{
+  "id": "weekend",
+  "order": 3,
+  "title": "浅草の週末",
+  "titleEn": "A weekend in Asakusa",
+  "description": "A sunny Saturday: Ken and Yui visit an old temple, buy souvenirs, get separated in the crowd, and try conveyor-belt sushi.",
+  "characters": [
+    {
+      "name": "ケン",
+      "reading": "けん",
+      "emoji": "🧑‍🎓",
+      "description": "Seeing old Tokyo for the first time."
+    },
+    {
+      "name": "ゆい",
+      "reading": "ゆい",
+      "emoji": "👩",
+      "description": "His guide for the day."
+    }
+  ]
+}

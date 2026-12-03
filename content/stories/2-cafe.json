@@ -1,0 +1,27 @@
+{
+  "id": "cafe",
+  "order": 2,
+  "title": "ゆいのカフェ",
+  "titleEn": "Yui's café",
+  "description": "Yui works at a little café near the station. One rainy evening, Mike the cat disappears.",
+  "characters": [
+    {
+      "name": "ゆい",
+      "reading": "ゆい",
+      "emoji": "👩",
+      "description": "Works part-time at a café."
+    },
+    {
+      "name": "ケン",
+      "reading": "けん",
+      "emoji": "🧑‍🎓",
+      "description": "Her neighbor from abroad."
+    },
+    {
+      "name": "ミケ",
+      "reading": "みけ",
+      "emoji": "🐈",
+      "description": "Yui's cat. Missing!"
+    }
+  ]
+}

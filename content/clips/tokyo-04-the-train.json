@@ -1,0 +1,171 @@
+{
+  "id": "tokyo-04",
+  "storyId": "tokyo",
+  "episode": 4,
+  "title": "電車",
+  "titleEn": "The train",
+  "scene": {"backdrop": "train", "place": "🚃", "cast": ["🧑‍🎓", "👩"]},
+  "sentences": [
+    {
+      "ja": "今日は月曜日です。",
+      "en": "Today is Monday.",
+      "visual": "📅",
+      "tokens": [
+        {"surface": "今日", "reading": "きょう", "base": "今日", "pos": "noun", "gloss": "today"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "月曜日", "reading": "げつようび", "base": "月曜日", "pos": "noun", "gloss": "Monday"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンとゆいは大学に行きます。",
+      "en": "Ken and Yui go to university.",
+      "visual": "🏫",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "大学", "reading": "だいがく", "base": "大学", "pos": "noun", "gloss": "university"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "行きます", "reading": "いきます", "base": "行く", "pos": "verb", "gloss": "go", "baseReading": "いく"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "駅は人が多いです。",
+      "en": "The station is crowded.",
+      "visual": "🚉",
+      "tokens": [
+        {"surface": "駅", "reading": "えき", "base": "駅", "pos": "noun", "gloss": "station"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "人", "reading": "ひと", "base": "人", "pos": "noun", "gloss": "person / people"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "二人は電車に乗ります。",
+      "en": "The two of them get on the train.",
+      "visual": "🚃",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "電車", "reading": "でんしゃ", "base": "電車", "pos": "noun", "gloss": "train"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "乗ります", "reading": "のります", "base": "乗る", "pos": "verb", "gloss": "get on", "baseReading": "のる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "電車は速いです。",
+      "en": "The train is fast.",
+      "visual": "💨",
+      "tokens": [
+        {"surface": "電車", "reading": "でんしゃ", "base": "電車", "pos": "noun", "gloss": "train"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "速い", "reading": "はやい", "base": "速い", "pos": "i-adjective", "gloss": "fast"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「大学は新宿ですか。」",
+      "en": "\"Is the university in Shinjuku?\"",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "大学", "reading": "だいがく", "base": "大学", "pos": "noun", "gloss": "university"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "新宿", "reading": "しんじゅく", "base": "新宿", "pos": "proper-noun", "gloss": "Shinjuku"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「はい、新宿です。」",
+      "en": "\"Yes, it's Shinjuku.\"",
+      "visual": "👍",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "はい", "reading": "はい", "base": "はい", "pos": "interjection", "gloss": "yes"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "新宿", "reading": "しんじゅく", "base": "新宿", "pos": "proper-noun", "gloss": "Shinjuku"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンはねむいです。",
+      "en": "Ken is sleepy.",
+      "visual": "😪",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ねむい", "reading": "ねむい", "base": "ねむい", "pos": "i-adjective", "gloss": "sleepy"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは寝ます。",
+      "en": "Ken falls asleep.",
+      "visual": "💤",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "寝ます", "reading": "ねます", "base": "寝る", "pos": "verb", "gloss": "sleeps", "baseReading": "ねる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ケンさん！新宿ですよ！」",
+      "en": "\"Ken! It's Shinjuku!\"",
+      "visual": "📢",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "新宿", "reading": "しんじゅく", "base": "新宿", "pos": "proper-noun", "gloss": "Shinjuku"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "よ", "reading": "よ", "base": "よ", "pos": "particle", "gloss": "(you know!)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "二人は電車を降ります。",
+      "en": "They get off the train.",
+      "visual": "🚶🚶",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "電車", "reading": "でんしゃ", "base": "電車", "pos": "noun", "gloss": "train"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "降ります", "reading": "おります", "base": "降りる", "pos": "verb", "gloss": "get off", "baseReading": "おりる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？ケンのかばんは？",
+      "en": "Huh? Where's Ken's bag?",
+      "visual": "🎒❓",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "かばん", "reading": "かばん", "base": "かばん", "pos": "noun", "gloss": "bag"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"}
+      ]
+    }
+  ]
+}

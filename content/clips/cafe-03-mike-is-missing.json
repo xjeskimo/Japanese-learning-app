@@ -1,0 +1,173 @@
+{
+  "id": "cafe-03",
+  "storyId": "cafe",
+  "episode": 3,
+  "title": "ミケがいない",
+  "titleEn": "Mike is missing",
+  "scene": {"backdrop": "night", "place": "🌙", "cast": ["👩", "🧑‍🎓"]},
+  "sentences": [
+    {
+      "ja": "ミケはゆいのねこです。",
+      "en": "Mike is Yui's cat.",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "白と黒と茶色のねこです。",
+      "en": "She's a white, black, and brown cat.",
+      "visual": "🤍🖤🤎",
+      "tokens": [
+        {"surface": "白", "reading": "しろ", "base": "白", "pos": "noun", "gloss": "white"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "黒", "reading": "くろ", "base": "黒", "pos": "noun", "gloss": "black"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "茶色", "reading": "ちゃいろ", "base": "茶色", "pos": "noun", "gloss": "brown"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ゆいの部屋にミケがいません。",
+      "en": "Mike isn't in Yui's room.",
+      "visual": "🚪",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "いません", "reading": "いません", "base": "いる", "pos": "verb", "gloss": "isn't", "baseReading": "いる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンの部屋にもいません。",
+      "en": "She isn't in Ken's room either.",
+      "visual": "🚪",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "いません", "reading": "いません", "base": "いる", "pos": "verb", "gloss": "isn't", "baseReading": "いる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「外ですか。」",
+      "en": "\"Is she outside?\"",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "外", "reading": "そと", "base": "外", "pos": "noun", "gloss": "outside"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "二人は外に出ます。",
+      "en": "The two of them go outside.",
+      "visual": "🚶🚶",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "外", "reading": "そと", "base": "外", "pos": "noun", "gloss": "outside"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "出ます", "reading": "でます", "base": "出る", "pos": "verb", "gloss": "go out", "baseReading": "でる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "外は暗いです。",
+      "en": "It's dark outside.",
+      "visual": "🌑",
+      "tokens": [
+        {"surface": "外", "reading": "そと", "base": "外", "pos": "noun", "gloss": "outside"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "暗い", "reading": "くらい", "base": "暗い", "pos": "i-adjective", "gloss": "dark"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ミケ！ミケ！」",
+      "en": "\"Mike! Mike!\"",
+      "visual": "📢",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ミケはいません。",
+      "en": "Mike isn't there.",
+      "visual": "🚫",
+      "tokens": [
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "いません", "reading": "いません", "base": "いる", "pos": "verb", "gloss": "isn't there", "baseReading": "いる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ゆいはかなしいです。",
+      "en": "Yui is sad.",
+      "visual": "😢",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "かなしい", "reading": "かなしい", "base": "かなしい", "pos": "i-adjective", "gloss": "sad"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「あした、公園をさがします。」",
+      "en": "\"Tomorrow I'll search the park.\"",
+      "visual": "🌳",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "あした", "reading": "あした", "base": "あした", "pos": "noun", "gloss": "tomorrow"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "公園", "reading": "こうえん", "base": "公園", "pos": "noun", "gloss": "park"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "さがします", "reading": "さがします", "base": "さがす", "pos": "verb", "gloss": "will search", "baseReading": "さがす"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンは「はい」と言います。",
+      "en": "Ken says, \"OK.\"",
+      "visual": "👍",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "はい", "reading": "はい", "base": "はい", "pos": "interjection", "gloss": "yes"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "言います", "reading": "いいます", "base": "言う", "pos": "verb", "gloss": "says", "baseReading": "いう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    }
+  ]
+}

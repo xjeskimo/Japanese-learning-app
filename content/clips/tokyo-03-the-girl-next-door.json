@@ -1,0 +1,170 @@
+{
+  "id": "tokyo-03",
+  "storyId": "tokyo",
+  "episode": 3,
+  "title": "となりの人",
+  "titleEn": "The girl next door",
+  "scene": {"backdrop": "home", "place": "🏠", "cast": ["🧑‍🎓", "👩", "🐈"]},
+  "sentences": [
+    {
+      "ja": "ケンは部屋に帰ります。",
+      "en": "Ken goes back to his room.",
+      "visual": "🏠",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "帰ります", "reading": "かえります", "base": "帰る", "pos": "verb", "gloss": "goes home", "baseReading": "かえる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "さいふは部屋にもありません。",
+      "en": "The wallet isn't in his room either.",
+      "visual": "🚫",
+      "tokens": [
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "ありません", "reading": "ありません", "base": "ある", "pos": "verb", "gloss": "isn't", "baseReading": "ある"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンはかなしいです。",
+      "en": "Ken is sad.",
+      "visual": "😢",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "かなしい", "reading": "かなしい", "base": "かなしい", "pos": "i-adjective", "gloss": "sad"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ピンポーン！",
+      "en": "Ding-dong!",
+      "visual": "🔔",
+      "tokens": [
+        {"surface": "ピンポーン", "reading": "ぴんぽーん", "base": "ピンポーン", "pos": "interjection", "gloss": "ding-dong (doorbell)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "「こんにちは。ゆいです。」",
+      "en": "\"Hello. I'm Yui.\"",
+      "visual": "👩",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "こんにちは", "reading": "こんにちは", "base": "こんにちは", "pos": "expression", "gloss": "hello"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「となりの部屋です。」",
+      "en": "\"I live next door.\"",
+      "visual": "🚪🚪",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "となり", "reading": "となり", "base": "となり", "pos": "noun", "gloss": "next door"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "部屋", "reading": "へや", "base": "部屋", "pos": "noun", "gloss": "room"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「これ、ケンさんのさいふですか。」",
+      "en": "\"Is this your wallet, Ken?\"",
+      "visual": "👛",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "これ", "reading": "これ", "base": "これ", "pos": "pronoun", "gloss": "this (thing)"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「はい！ありがとうございます！」",
+      "en": "\"Yes! Thank you!\"",
+      "visual": "🙏",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "はい", "reading": "はい", "base": "はい", "pos": "interjection", "gloss": "yes"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "ありがとうございます", "reading": "ありがとうございます", "base": "ありがとうございます", "pos": "expression", "gloss": "thank you (polite)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "さいふはコンビニにありました。",
+      "en": "The wallet was at the konbini.",
+      "visual": "🏪",
+      "tokens": [
+        {"surface": "さいふ", "reading": "さいふ", "base": "さいふ", "pos": "noun", "gloss": "wallet"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "コンビニ", "reading": "こんびに", "base": "コンビニ", "pos": "noun", "gloss": "convenience store"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "ありました", "reading": "ありました", "base": "ある", "pos": "verb", "gloss": "was", "baseReading": "ある"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ゆいも学生です。",
+      "en": "Yui is a student too.",
+      "visual": "🎒",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "学生", "reading": "がくせい", "base": "学生", "pos": "noun", "gloss": "student"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あ、ねこ！",
+      "en": "Oh, the cat!",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "あ", "reading": "あ", "base": "あ", "pos": "interjection", "gloss": "oh!"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "「ミケです。わたしのねこです。」",
+      "en": "\"That's Mike. She's my cat.\"",
+      "visual": "🐈",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "わたし", "reading": "わたし", "base": "わたし", "pos": "pronoun", "gloss": "I / me"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "ねこ", "reading": "ねこ", "base": "ねこ", "pos": "noun", "gloss": "cat"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    }
+  ]
+}

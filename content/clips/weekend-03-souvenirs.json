@@ -1,0 +1,178 @@
+{
+  "id": "weekend-03",
+  "storyId": "weekend",
+  "episode": 3,
+  "title": "おみやげ",
+  "titleEn": "Souvenirs",
+  "scene": {"backdrop": "shop", "place": "🎁", "cast": ["🧑‍🎓", "👩"]},
+  "sentences": [
+    {
+      "ja": "お寺の前に店が多いです。",
+      "en": "There are lots of shops in front of the temple.",
+      "visual": "🏪🏪🏪",
+      "tokens": [
+        {"surface": "お寺", "reading": "おてら", "base": "お寺", "pos": "noun", "gloss": "temple"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "前", "reading": "まえ", "base": "前", "pos": "noun", "gloss": "in front (of)"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "店", "reading": "みせ", "base": "店", "pos": "noun", "gloss": "shop / store"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ケンさん、おみやげを買いますか。」",
+      "en": "\"Ken, are you buying souvenirs?\"",
+      "visual": "🎁",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "おみやげ", "reading": "おみやげ", "base": "おみやげ", "pos": "noun", "gloss": "souvenir / gift"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "will buy", "baseReading": "かう"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「はい。母におみやげを買います。」",
+      "en": "\"Yes. I'm buying a souvenir for my mother.\"",
+      "visual": "👩‍🦳",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "はい", "reading": "はい", "base": "はい", "pos": "interjection", "gloss": "yes"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "母", "reading": "はは", "base": "母", "pos": "noun", "gloss": "(my) mother"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "おみやげ", "reading": "おみやげ", "base": "おみやげ", "pos": "noun", "gloss": "souvenir / gift"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "will buy", "baseReading": "かう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンはせんすを見ます。",
+      "en": "Ken looks at folding fans.",
+      "visual": "🪭",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "せんす", "reading": "せんす", "base": "せんす", "pos": "noun", "gloss": "folding fan"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "見ます", "reading": "みます", "base": "見る", "pos": "verb", "gloss": "looks at", "baseReading": "みる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「すみません。これはいくらですか。」",
+      "en": "\"Excuse me. How much is this?\"",
+      "visual": "💴❓",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "すみません", "reading": "すみません", "base": "すみません", "pos": "expression", "gloss": "excuse me"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "これ", "reading": "これ", "base": "これ", "pos": "pronoun", "gloss": "this (thing)"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "いくら", "reading": "いくら", "base": "いくら", "pos": "noun", "gloss": "how much"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「三千円です。」",
+      "en": "\"It's 3,000 yen.\"",
+      "visual": "💴",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "三千", "reading": "さんぜん", "base": "三千", "pos": "number", "gloss": "three thousand"},
+        {"surface": "円", "reading": "えん", "base": "円", "pos": "counter", "gloss": "yen"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「高いですね…」",
+      "en": "\"That's expensive...\"",
+      "visual": "😬",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "高い", "reading": "たかい", "base": "高い", "pos": "i-adjective", "gloss": "expensive / tall"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "…", "reading": "…", "base": "…", "pos": "punctuation", "gloss": "…"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「こちらは千円ですよ。」",
+      "en": "\"This one is 1,000 yen.\"",
+      "visual": "🪭",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "こちら", "reading": "こちら", "base": "こちら", "pos": "pronoun", "gloss": "this one (polite)"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "千", "reading": "せん", "base": "千", "pos": "number", "gloss": "one thousand"},
+        {"surface": "円", "reading": "えん", "base": "円", "pos": "counter", "gloss": "yen"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "よ", "reading": "よ", "base": "よ", "pos": "particle", "gloss": "(you know!)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「安いですね！これをください。」",
+      "en": "\"That's cheap! I'll take it.\"",
+      "visual": "😄",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "安い", "reading": "やすい", "base": "安い", "pos": "i-adjective", "gloss": "cheap"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "これ", "reading": "これ", "base": "これ", "pos": "pronoun", "gloss": "this (thing)"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "ください", "reading": "ください", "base": "ください", "pos": "expression", "gloss": "please (give me)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ゆいはお菓子を買います。",
+      "en": "Yui buys some sweets.",
+      "visual": "🍡",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "お菓子", "reading": "おかし", "base": "お菓子", "pos": "noun", "gloss": "sweets / snacks"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "buys", "baseReading": "かう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ミケにもおみやげを買います。」",
+      "en": "\"I'll buy a souvenir for Mike, too.\"",
+      "visual": "🐟",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ミケ", "reading": "みけ", "base": "ミケ", "pos": "proper-noun", "gloss": "Mike (the cat; \"calico\")"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "おみやげ", "reading": "おみやげ", "base": "おみやげ", "pos": "noun", "gloss": "souvenir / gift"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "買います", "reading": "かいます", "base": "買う", "pos": "verb", "gloss": "will buy", "baseReading": "かう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    }
+  ]
+}

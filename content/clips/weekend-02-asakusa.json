@@ -1,0 +1,169 @@
+{
+  "id": "weekend-02",
+  "storyId": "weekend",
+  "episode": 2,
+  "title": "浅草",
+  "titleEn": "Asakusa",
+  "scene": {"backdrop": "street", "place": "🏮", "cast": ["🧑‍🎓", "👩"]},
+  "sentences": [
+    {
+      "ja": "二人は電車で浅草に行きます。",
+      "en": "The two of them go to Asakusa by train.",
+      "visual": "🚃",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "電車", "reading": "でんしゃ", "base": "電車", "pos": "noun", "gloss": "train"},
+        {"surface": "で", "reading": "で", "base": "で", "pos": "particle", "gloss": "at / by (means)"},
+        {"surface": "浅草", "reading": "あさくさ", "base": "浅草", "pos": "proper-noun", "gloss": "Asakusa"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "行きます", "reading": "いきます", "base": "行く", "pos": "verb", "gloss": "go", "baseReading": "いく"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "浅草の駅は小さいです。",
+      "en": "Asakusa station is small.",
+      "visual": "🚉",
+      "tokens": [
+        {"surface": "浅草", "reading": "あさくさ", "base": "浅草", "pos": "proper-noun", "gloss": "Asakusa"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "駅", "reading": "えき", "base": "駅", "pos": "noun", "gloss": "station"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "小さい", "reading": "ちいさい", "base": "小さい", "pos": "i-adjective", "gloss": "small"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "二人は外に出ます。",
+      "en": "They go outside.",
+      "visual": "🚶🚶",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "外", "reading": "そと", "base": "外", "pos": "noun", "gloss": "outside"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "出ます", "reading": "でます", "base": "出る", "pos": "verb", "gloss": "go out", "baseReading": "でる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "人がとても多いです！",
+      "en": "There are so many people!",
+      "visual": "👥👥👥",
+      "tokens": [
+        {"surface": "人", "reading": "ひと", "base": "人", "pos": "noun", "gloss": "person / people"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "とても", "reading": "とても", "base": "とても", "pos": "adverb", "gloss": "very"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "「あれは何ですか。」",
+      "en": "\"What's that?\"",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "pronoun", "gloss": "that (over there)"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "何", "reading": "なん", "base": "何", "pos": "pronoun", "gloss": "what", "baseReading": "なに"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "か", "reading": "か", "base": "か", "pos": "particle", "gloss": "question marker"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「雷門です。」",
+      "en": "\"That's Kaminarimon, the Thunder Gate.\"",
+      "visual": "⛩️",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "雷門", "reading": "かみなりもん", "base": "雷門", "pos": "proper-noun", "gloss": "Kaminarimon (the Thunder Gate)"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "大きいちょうちんがあります。",
+      "en": "There's a big paper lantern.",
+      "visual": "🏮",
+      "tokens": [
+        {"surface": "大きい", "reading": "おおきい", "base": "大きい", "pos": "i-adjective", "gloss": "big"},
+        {"surface": "ちょうちん", "reading": "ちょうちん", "base": "ちょうちん", "pos": "noun", "gloss": "paper lantern"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "あります", "reading": "あります", "base": "ある", "pos": "verb", "gloss": "there is", "baseReading": "ある"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "赤いです。",
+      "en": "It's red.",
+      "visual": "🔴",
+      "tokens": [
+        {"surface": "赤い", "reading": "あかい", "base": "赤い", "pos": "i-adjective", "gloss": "red"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンは写真をとります。",
+      "en": "Ken takes a photo.",
+      "visual": "📸",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "写真", "reading": "しゃしん", "base": "写真", "pos": "noun", "gloss": "photo"},
+        {"surface": "を", "reading": "を", "base": "を", "pos": "particle", "gloss": "object marker (said 'o')"},
+        {"surface": "とります", "reading": "とります", "base": "とる", "pos": "verb", "gloss": "takes", "baseReading": "とる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「ゆいさんも、いっしょに！」",
+      "en": "\"You too, Yui, together!\"",
+      "visual": "🤳",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "さん", "reading": "さん", "base": "さん", "pos": "suffix", "gloss": "Mr. / Ms. (polite name ending)"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "、", "reading": "、", "base": "、", "pos": "punctuation", "gloss": "、"},
+        {"surface": "いっしょ", "reading": "いっしょ", "base": "いっしょ", "pos": "noun", "gloss": "together"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "二人の写真です。",
+      "en": "It's a photo of the two of them.",
+      "visual": "🖼️",
+      "tokens": [
+        {"surface": "二人", "reading": "ふたり", "base": "二人", "pos": "noun", "gloss": "two people / the two of them"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "写真", "reading": "しゃしん", "base": "写真", "pos": "noun", "gloss": "photo"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "「いい写真ですね。」",
+      "en": "\"That's a nice photo.\"",
+      "visual": "😊",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "いい", "reading": "いい", "base": "いい", "pos": "i-adjective", "gloss": "good / nice"},
+        {"surface": "写真", "reading": "しゃしん", "base": "写真", "pos": "noun", "gloss": "photo"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "ね", "reading": "ね", "base": "ね", "pos": "particle", "gloss": "(right? / isn't it)"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    }
+  ]
+}

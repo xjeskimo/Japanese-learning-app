@@ -1,0 +1,168 @@
+{
+  "id": "tokyo-06",
+  "storyId": "tokyo",
+  "episode": 6,
+  "title": "大学",
+  "titleEn": "University",
+  "scene": {"backdrop": "campus", "place": "🏫", "cast": ["🧑‍🎓", "👩", "👨‍🏫"]},
+  "sentences": [
+    {
+      "ja": "ここは大学です。",
+      "en": "This is the university.",
+      "visual": "🏫",
+      "tokens": [
+        {"surface": "ここ", "reading": "ここ", "base": "ここ", "pos": "pronoun", "gloss": "here / this place"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "大学", "reading": "だいがく", "base": "大学", "pos": "noun", "gloss": "university"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "大学はとても大きいです。",
+      "en": "The university is very big.",
+      "visual": "🏛️",
+      "tokens": [
+        {"surface": "大学", "reading": "だいがく", "base": "大学", "pos": "noun", "gloss": "university"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "とても", "reading": "とても", "base": "とても", "pos": "adverb", "gloss": "very"},
+        {"surface": "大きい", "reading": "おおきい", "base": "大きい", "pos": "i-adjective", "gloss": "big"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "教室に学生が多いです。",
+      "en": "There are lots of students in the classroom.",
+      "visual": "👥",
+      "tokens": [
+        {"surface": "教室", "reading": "きょうしつ", "base": "教室", "pos": "noun", "gloss": "classroom"},
+        {"surface": "に", "reading": "に", "base": "に", "pos": "particle", "gloss": "to / in / at"},
+        {"surface": "学生", "reading": "がくせい", "base": "学生", "pos": "noun", "gloss": "student"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "多い", "reading": "おおい", "base": "多い", "pos": "i-adjective", "gloss": "many / a lot"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ケンとゆいは座ります。",
+      "en": "Ken and Yui sit down.",
+      "visual": "🪑",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "と", "reading": "と", "base": "と", "pos": "particle", "gloss": "and / with"},
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "座ります", "reading": "すわります", "base": "座る", "pos": "verb", "gloss": "sit down", "baseReading": "すわる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "先生が来ます。",
+      "en": "The teacher comes in.",
+      "visual": "🚪",
+      "tokens": [
+        {"surface": "先生", "reading": "せんせい", "base": "先生", "pos": "noun", "gloss": "teacher"},
+        {"surface": "が", "reading": "が", "base": "が", "pos": "particle", "gloss": "subject marker"},
+        {"surface": "来ます", "reading": "きます", "base": "来る", "pos": "verb", "gloss": "comes", "baseReading": "くる"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "あれ？",
+      "en": "Huh?",
+      "visual": "❓",
+      "tokens": [
+        {"surface": "あれ", "reading": "あれ", "base": "あれ", "pos": "interjection", "gloss": "huh? / hm?", "id": "あれ~huh"},
+        {"surface": "？", "reading": "？", "base": "？", "pos": "punctuation", "gloss": "？"}
+      ]
+    },
+    {
+      "ja": "先生はコンビニの人です！",
+      "en": "The teacher is the konbini guy!",
+      "visual": "😲",
+      "tokens": [
+        {"surface": "先生", "reading": "せんせい", "base": "先生", "pos": "noun", "gloss": "teacher"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "コンビニ", "reading": "こんびに", "base": "コンビニ", "pos": "noun", "gloss": "convenience store"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "人", "reading": "ひと", "base": "人", "pos": "noun", "gloss": "person / people"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "！", "reading": "！", "base": "！", "pos": "punctuation", "gloss": "！"}
+      ]
+    },
+    {
+      "ja": "「こんにちは。田中です。」",
+      "en": "\"Hello. I'm Tanaka.\"",
+      "visual": "👨‍🏫",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "こんにちは", "reading": "こんにちは", "base": "こんにちは", "pos": "expression", "gloss": "hello"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "田中", "reading": "たなか", "base": "田中", "pos": "proper-noun", "gloss": "Tanaka (family name)"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "「わたしは先生です。コンビニもわたしの店です。」",
+      "en": "\"I'm a teacher. The konbini is my shop, too.\"",
+      "visual": "🏪",
+      "tokens": [
+        {"surface": "「", "reading": "「", "base": "「", "pos": "punctuation", "gloss": "「"},
+        {"surface": "わたし", "reading": "わたし", "base": "わたし", "pos": "pronoun", "gloss": "I / me"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "先生", "reading": "せんせい", "base": "先生", "pos": "noun", "gloss": "teacher"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "コンビニ", "reading": "こんびに", "base": "コンビニ", "pos": "noun", "gloss": "convenience store"},
+        {"surface": "も", "reading": "も", "base": "も", "pos": "particle", "gloss": "too / also"},
+        {"surface": "わたし", "reading": "わたし", "base": "わたし", "pos": "pronoun", "gloss": "I / me"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "店", "reading": "みせ", "base": "店", "pos": "noun", "gloss": "shop / store"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"},
+        {"surface": "」", "reading": "」", "base": "」", "pos": "punctuation", "gloss": "」"}
+      ]
+    },
+    {
+      "ja": "ケンはびっくりします。",
+      "en": "Ken is surprised.",
+      "visual": "😳",
+      "tokens": [
+        {"surface": "ケン", "reading": "けん", "base": "ケン", "pos": "proper-noun", "gloss": "Ken"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "びっくり", "reading": "びっくり", "base": "びっくり", "pos": "adverb", "gloss": "surprised"},
+        {"surface": "します", "reading": "します", "base": "する", "pos": "verb", "gloss": "does (= is surprised)", "baseReading": "する"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "ゆいは笑います。",
+      "en": "Yui laughs.",
+      "visual": "😄",
+      "tokens": [
+        {"surface": "ゆい", "reading": "ゆい", "base": "ゆい", "pos": "proper-noun", "gloss": "Yui"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "笑います", "reading": "わらいます", "base": "笑う", "pos": "verb", "gloss": "laughs", "baseReading": "わらう"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    },
+    {
+      "ja": "東京の毎日はおもしろいです。",
+      "en": "Every day in Tokyo is interesting.",
+      "visual": "🌆",
+      "tokens": [
+        {"surface": "東京", "reading": "とうきょう", "base": "東京", "pos": "proper-noun", "gloss": "Tokyo"},
+        {"surface": "の", "reading": "の", "base": "の", "pos": "particle", "gloss": "'s / of"},
+        {"surface": "毎日", "reading": "まいにち", "base": "毎日", "pos": "noun", "gloss": "every day"},
+        {"surface": "は", "reading": "は", "base": "は", "pos": "particle", "gloss": "topic marker (said 'wa')"},
+        {"surface": "おもしろい", "reading": "おもしろい", "base": "おもしろい", "pos": "i-adjective", "gloss": "interesting / fun"},
+        {"surface": "です", "reading": "です", "base": "です", "pos": "copula", "gloss": "is / am / are"},
+        {"surface": "。", "reading": "。", "base": "。", "pos": "punctuation", "gloss": "。"}
+      ]
+    }
+  ]
+}
