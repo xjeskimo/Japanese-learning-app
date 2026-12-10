@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "ponytail": {
+      "commit": "7820327f17ef3995a06f93d0dcf218245f5b350f",
+      "computedHash": "56d72677aca02689ac89bd48734e8c19b40ab86716d1257eaf5f1238b43cda6b",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
